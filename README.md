@@ -1,161 +1,100 @@
-# 🤖 Hexapod ROS
+# 🚁 Coordinated Autonomous Drone Fleet
 
-> Bio-inspired Hexapod Robot Simulation using ROS Noetic & Gazebo
+Projet réalisé dans le cadre du Master 1 à l'ISEN Brest.
 
-<p align="center">
-<img src="images/hexapod.gif" width="700">
-</p>
+## 📖 Description
 
----
+Ce projet a pour objectif de développer une plateforme permettant de faire voler plusieurs drones Crazyflie de manière autonome en intérieur à l'aide du système de localisation Lighthouse.
 
-## 📖 Overview
+L'objectif final est de réaliser une chorégraphie de drones destinée aux journées portes ouvertes de l'ISEN.
 
-This project consists of the complete development of a **bio-inspired hexapod robot**
-simulated using **ROS Noetic** and **Gazebo**.
+## ✨ Fonctionnalités
 
-The objective was to design a modular robot capable of performing several walking
-gaits while respecting realistic robot dynamics.
-
-The robot was entirely modeled in **URDF/Xacro**, integrated into Gazebo and
-controlled through ROS.
-
----
-
-## 🚀 Features
-
-- ✅ 24 Degrees of Freedom (24 DOF)
-- ✅ Complete URDF/Xacro robot model
-- ✅ Gazebo simulation
-- ✅ ROS Control integration
-- ✅ Tripod gait
-- ✅ Wave gait
-- ✅ Rotation gait
-- ✅ Python & C++ controllers
-- ✅ Modular ROS architecture
-
----
+- Contrôle d'un drone Crazyflie
+- Contrôle simultané de plusieurs drones
+- Vol autonome avec scripts Python
+- Localisation intérieure grâce au système Lighthouse V2
+- Construction d'une cage de sécurité
+- Supports de fixation conçus en impression 3D
+- Documentation complète des procédures d'installation et de calibration
 
 ## 🛠 Technologies
 
-| Category | Technologies |
-|----------|--------------|
-| Robot Operating System | ROS Noetic |
-| Simulation | Gazebo |
-| Robot Description | URDF / Xacro |
-| Programming | Python, C++ |
-| OS | Ubuntu Linux |
-| Version Control | Git |
+- Python
+- Crazyflie-lib-python
+- Crazyflie Client (cfclient)
+- Bitcraze Firmware
+- Lighthouse V2
+- Crazyradio PA
+- Impression 3D
+- Linux
 
----
+## 🏗 Hardware
 
-## 📷 Demonstration
+- Crazyflie 2.1
+- Crazyradio PA
+- SteamVR Lighthouse V2
+- Batteries LiPo
+- Cage de sécurité 2 × 2 × 2 m
+- Supports imprimés en 3D
 
-### Robot Model
-
-<p align="center">
-<img src="images/model.png" width="700">
-</p>
-
----
-
-### Gazebo Simulation
-
-<p align="center">
-<img src="images/gazebo.png" width="700">
-</p>
-
----
-
-### Walking
-
-<p align="center">
-<img src="images/walking.gif" width="700">
-</p>
-
----
-
-## 📂 Project Structure
+## 📂 Projet
 
 ```
-hexapod-ros
-│
-├── launch/
-├── urdf/
-├── meshes/
-├── config/
-├── worlds/
+.
 ├── scripts/
-├── src/
+├── documentation/
+├── firmware/
+├── models/
 ├── images/
 └── README.md
 ```
 
----
+## 🚀 Réalisations
 
-## ⚙ Installation
+### Construction de la cage
 
-Clone the repository
+- Conception d'une cage de protection de 2 × 2 m
+- Intégration d'un filet de sécurité
+- Conception de supports imprimés en 3D
+- Fabrication d'un quatrième poteau sur mesure
 
-```bash
-git clone https://github.com/Mobenz00/hexapod-ros.git
-```
+### Vol autonome
 
-Create a Catkin workspace
+- Calibration du système Lighthouse
+- Configuration du Crazyflie
+- Développement de scripts Python
+- Automatisation des séquences de vol
 
-```bash
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws/src
-```
+### Vol en flotte
 
-Move the package
+- Synchronisation de plusieurs drones
+- Coordination des trajectoires
+- Préparation d'une chorégraphie
+- Gestion de la sécurité des vols multiples
 
-```bash
-cp -r hexapod-ros .
-```
+## ⚠ Difficultés rencontrées
 
-Compile
+- Calibration complexe des capteurs
+- Installation du système Lighthouse
+- Réflexions infrarouges perturbant la localisation
+- Autonomie limitée des batteries
+- Contraintes d'accès au laboratoire
 
-```bash
-cd ..
-catkin_make
-```
+## 📷 Illustrations
 
-Source
+Ajouter ici :
 
-```bash
-source devel/setup.bash
-```
+- Cage de sécurité
+- Crazyflie
+- Lighthouse
+- Vol en flotte
+- Impression 3D
 
-Launch
+## 👨‍💻 Auteur
 
-```bash
-roslaunch hexapod launch.launch
-```
+**Mohamed Benzouine**
 
----
+Master 1 - Robotique & Systèmes Embarqués
 
-## 🎯 Skills Demonstrated
-
-- Robot Modeling
-- ROS Development
-- Gazebo Simulation
-- Robot Locomotion
-- C++ Programming
-- Python Programming
-- Linux
-- Git
-- Robotics Software Architecture
-
----
-
-## 👨‍💻 Author
-
-**Mohamed BENZOUINE**
-
-Engineering Student – Robotics & Embedded Systems
-
-📧 Mohamedbenzouine000@gmail.com
-
-GitHub
-
-https://github.com/Mobenz00
+ISEN Brest
