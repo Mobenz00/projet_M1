@@ -96,7 +96,9 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
   <img src="lighthouse.jpg" width="350">
 </p>
 - Vol en flotte
-- Impression 3D
+<p align="center">
+  <img src="flot.jpg" width="350">
+</p>
 
 ## Auteur
 
