@@ -2,7 +2,7 @@
 
 Projet réalisé dans le cadre du Master 1 à l'ISEN Brest.
 
-## 📖 Description
+## Description
 
 Ce projet a pour objectif de développer une plateforme permettant de faire voler plusieurs drones Crazyflie de manière autonome en intérieur à l'aide du système de localisation Lighthouse.
 
@@ -94,6 +94,7 @@ Ajouter ici :
 ## Auteur
 
 **Mohamed Benzouine**
+**Alexandre Gomas**
 
 Master 1 - Robotique & Systèmes Embarqués
 
