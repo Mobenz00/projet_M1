@@ -86,6 +86,9 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 Ajouter ici :
 
 - Cage de sécurité
+<p align="center">
+  <img src="cage.jpg" width="700">
+</p>
 - Crazyflie
 - Lighthouse
 - Vol en flotte
