@@ -1,4 +1,4 @@
-# 🚁 Coordinated Autonomous Drone Fleet
+# Coordinated Autonomous Drone Fleet
 
 Projet réalisé dans le cadre du Master 1 à l'ISEN Brest.
 
@@ -8,7 +8,7 @@ Ce projet a pour objectif de développer une plateforme permettant de faire vole
 
 L'objectif final est de réaliser une chorégraphie de drones destinée aux journées portes ouvertes de l'ISEN.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - Contrôle d'un drone Crazyflie
 - Contrôle simultané de plusieurs drones
@@ -18,7 +18,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 - Supports de fixation conçus en impression 3D
 - Documentation complète des procédures d'installation et de calibration
 
-## 🛠 Technologies
+## Technologies
 
 - Python
 - Crazyflie-lib-python
@@ -29,7 +29,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 - Impression 3D
 - Linux
 
-## 🏗 Hardware
+## Hardware
 
 - Crazyflie 2.1
 - Crazyradio PA
@@ -38,7 +38,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 - Cage de sécurité 2 × 2 × 2 m
 - Supports imprimés en 3D
 
-## 📂 Projet
+## Projet
 
 ```
 .
@@ -50,7 +50,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 └── README.md
 ```
 
-## 🚀 Réalisations
+## Réalisations
 
 ### Construction de la cage
 
@@ -73,7 +73,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 - Préparation d'une chorégraphie
 - Gestion de la sécurité des vols multiples
 
-## ⚠ Difficultés rencontrées
+## Difficultés rencontrées
 
 - Calibration complexe des capteurs
 - Installation du système Lighthouse
@@ -81,7 +81,7 @@ L'objectif final est de réaliser une chorégraphie de drones destinée aux jour
 - Autonomie limitée des batteries
 - Contraintes d'accès au laboratoire
 
-## 📷 Illustrations
+## Illustrations
 
 Ajouter ici :
 
@@ -91,10 +91,9 @@ Ajouter ici :
 - Vol en flotte
 - Impression 3D
 
-## 👨‍💻 Auteur
+## Auteur
 
 **Mohamed Benzouine**
 
 Master 1 - Robotique & Systèmes Embarqués
 
-ISEN Brest
